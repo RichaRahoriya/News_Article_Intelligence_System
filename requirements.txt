@@ -1,0 +1,10 @@
+datasets
+pandas
+numpy
+nltk
+spacy
+sentence-transformers
+transformers
+faiss-cpu
+keybert
+scikit-learn
